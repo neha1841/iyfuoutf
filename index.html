@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Aneurysm Repair Interactive Game</title>
+  <style>
+    body { font-family: Arial; text-align: center; background: #f0f0f0; }
+    #artery { width: 400px; height: 60px; background: red; border-radius: 30px; margin: 20px auto; position: relative; }
+    #aneurysm { width: 100px; height: 60px; background: pink; border-radius: 30px; position: absolute; left: 150px; top: 0; box-shadow: 0 0 10px #ff8080; }
+    #graft { width: 100px; height: 60px; background: lightgray; border-radius: 30px; position: absolute; left: 150px; top: 0; display: none; box-shadow: inset 0 0 10px #555; }
+    button { padding: 10px 20px; font-size: 18px; margin: 10px; cursor: pointer; }
+    #message { font-size: 20px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Open Aneurysm Repair Game</h1>
+  <p>Fix the weakened artery wall by replacing it with a strong graft!</p>
+
+  <div id="artery">
+    <div id="aneurysm"></div>
+    <div id="graft"></div>
+  </div>
+
+  <button onclick="repair()">Repair Aneurysm</button>
+
+  <div id="message"></div>
+
+  <script>
+    function repair() {
+      document.getElementById("aneurysm").style.display = "none";
+      document.getElementById("graft").style.display = "block";
+      document.getElementById("message").innerText = "✅ Repair Successful! Blood can flow safely again.";
+    }
+  </script>
+</body>
+</html>
